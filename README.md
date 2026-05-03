@@ -105,15 +105,3 @@ This dashboard can help:
 * Include customer segmentation
 * Integrate real-time data sources
 * Enhance predictive analytics
-
----
-
-## 👤 Author
-
-**Om Agarwal**
-
----
-
-## ⭐ If you found this useful
-
-Feel free to star ⭐ the repository and share your feedback!
