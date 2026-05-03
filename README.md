@@ -75,7 +75,8 @@ mobile-sales-analysis-dashboard/
 
 ## 🖼 Dashboard Preview
 
-![Dashboard Preview](screenshots/dashboard_preview.png)
+<img width="589" height="329" alt="Power BI  Dashboard" src="https://github.com/user-attachments/assets/2437680c-0fb1-49b0-a895-c1a90cbe7d18" />
+
 
 ---
 
